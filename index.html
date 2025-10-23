@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Amazon Connect Chat Test</title>
+</head>
+<body>
+    <h1>Amazon Connect Chat Test Page</h1>
+    <p>The chat widget should appear here (usually in the corner of the screen).</p>
+
+    <script type="text/javascript">
+        (function(w, d, x, id){
+          s=d.createElement('script');
+          s.src='https://vjcontactcenter00dgk000004yohd.my.connect.aws/connectwidget/static/amazon-connect-chat-interface-client.js';
+          s.async=1;
+          s.id=id;
+          d.getElementsByTagName('head')[0].appendChild(s);
+          w[x] =  w[x] || function() { (w[x].ac = w[x].ac || []).push(arguments) };
+        })(window, document, 'amazon_connect', 'e356a671-0264-4794-9d0e-92e6e66424cf');
+        amazon_connect('styles', { iconType: 'CHAT', openChat: { color: '#ffffff', backgroundColor: '#123456' }, closeChat: { color: '#ffffff', backgroundColor: '#123456'} });
+        amazon_connect('snippetId', 'QVFJREFIaitkSjI5bmxQa0VVWEdvTGRKOWZqVnBqWEdvNlBJMjhzbEYweXVKMmtjWEFFSVZ5UkhXbVdkRmJEZGh6Z2Q2cGRvQUFBQWJqQnNCZ2txaGtpRzl3MEJCd2FnWHpCZEFnRUFNRmdHQ1NxR1NJYjNEUUVIQVRBZUJnbGdoa2dCWlFNRUFTNHdFUVFNdFZ4NUxmRnFxK1pIWmZxS0FnRVFnQ3Q0OUlmY21BcDdFWitwcCs5am83dThyd1pEcm5nVHdNcXp3RWxhNy9JRmMwZ2dndE4yVU5YeC9wTXM6OjFJNFVNNDB4dGU5dExoWGY4MERDdjcrcW13NDc4V1M5bnJIUHZ3VFE2eHo3OGhkc3pOamFxTG4xd0JrTjRuM0tJcHg4NEt0N0JkZDVsb0NNeFZVS0RwSjl5UkJyeVpoc3pmRGZpeGUrR3dQWkVFUit5bytqOGg4a3pMcHlJRHRMNDFTSHVoNGNyRU1SdXpaZjg4V0ZsL0thM0VyT2ZxUT0=');
+        amazon_connect('supportedMessagingContentTypes', [ 'text/plain', 'text/markdown', 'application/vnd.amazonaws.connect.message.interactive', 'application/vnd.amazonaws.connect.message.interactive.response' ]);
+      </script>
+    </body>
+</html>
